@@ -1,0 +1,9 @@
+burn-inspector-cli
+Copyright (c) 2026 Dodai0419
+
+This project contains code from yzrkbys/burn-inspector (https://github.com/yzrkbys/burn-inspector), MIT License:
+Copyright (c) 2026 yzrkbys
+
+burn-inspector.mjs ports runBilateralCpu, computeBurnMetrics, flattenConnectedBackground, samplePatchMedianRgb
+and hash01 from public/compute-core.mjs (commit c969338). bench/upstream-compute-core.mjs is an unmodified copy
+of that file, used only by bench.mjs. The demo picture follows upstream's unit test.

@@ -1,0 +1,13 @@
+{
+  "name": "burn-inspector-cli",
+  "plugins": [
+    {
+      "name": "burn-inspector-cli",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "category": "Coding"
+    }
+  ]
+}

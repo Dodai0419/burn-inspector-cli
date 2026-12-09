@@ -1,0 +1,27 @@
+{
+  "name": "burn-inspector-cli",
+  "version": "0.1.0",
+  "description": "Find and remove faint horizontal colour stripes (generation burn) in AI images from the CLI: one file, zero deps, same pixels as Burn Inspector.",
+  "author": {
+    "name": "Dodai0419"
+  },
+  "repository": "https://github.com/Dodai0419/burn-inspector-cli",
+  "license": "MIT",
+  "keywords": [
+    "ai-image",
+    "generation-burn",
+    "banding",
+    "image-processing",
+    "claude-code",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "burn-inspector-cli",
+    "shortDescription": "Find and remove faint horizontal colour stripes (generation burn) in AI images from the CLI: one file, zero deps, same pixels as Burn Inspector.",
+    "category": "Coding",
+    "defaultPrompt": [
+      "Check renders/ for generation burn stripes and clean them"
+    ]
+  }
+}

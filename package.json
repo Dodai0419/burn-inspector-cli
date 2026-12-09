@@ -1,0 +1,8 @@
+{
+  "name": "burn-inspector-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": { "burn-inspector": "burn-inspector.mjs" },
+  "license": "MIT"
+}
