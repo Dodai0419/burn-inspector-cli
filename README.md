@@ -8,7 +8,7 @@
 
 Works with **Claude Code** and **Codex**.
 
-![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg) ![Status: prototype](https://img.shields.io/badge/status-prototype-orange.svg) ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-brightgreen.svg)
+[![CI](https://github.com/Dodai0419/burn-inspector-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/Dodai0419/burn-inspector-cli/actions/workflows/ci.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg) ![Status: prototype](https://img.shields.io/badge/status-prototype-orange.svg) ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-brightgreen.svg)
 
 </div>
 
